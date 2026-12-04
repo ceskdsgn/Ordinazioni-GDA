@@ -42,6 +42,8 @@ function showTab(tab){
   document.getElementById('screen-'+tab).classList.add('visible');
   // dark topbar only on sala
   document.querySelector('.topbar').classList.toggle('dark-nav', tab==='cameriere');
+  document.documentElement.classList.toggle('dark-page', tab==='cameriere');
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', tab==='cameriere'?'#222220':'#ffffff');
   const m={cameriere:'sala',cucina:'cuci',dolci:'dolci',tavoli:'tavo',menu:'menu'};
   document.getElementById('tab-'+m[tab]).classList.add('active');
   if(tab==='cameriere') loadSalaLevel0();
