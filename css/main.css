@@ -14,7 +14,7 @@ html, body { height: 100%; }
 }
 /* app installata in Home (iOS 26): sotto l'orario iOS disegna una sfumatura non disattivabile
    che scende oltre la safe area → spostiamo giù le barre in alto di --top-extra per lasciarla sul vuoto */
-@media (display-mode: standalone){:root{--top-extra:8px;}}
+@media (display-mode: standalone){:root{--top-extra:2px;}}
 
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg0);color:var(--text-pri);font-size:16px;line-height:1.5;padding-top:calc(49px + var(--top-inset));}
 /* iOS (PWA) colora la sfumatura sotto la status bar col fondo della pagina: in sala deve essere scuro come la topbar */
